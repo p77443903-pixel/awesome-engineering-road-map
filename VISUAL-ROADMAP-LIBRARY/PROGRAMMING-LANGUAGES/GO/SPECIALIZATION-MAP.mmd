@@ -1,0 +1,7 @@
+flowchart TD
+    Base["Go Core (Levels 0-4) + net/http & Testing (Level 5)"]
+
+    Base --> T1["Track 1: Cloud-Native Backend & Microservices<br/>net/http (Go 1.22+ Routing), Chi/Gin, PostgreSQL (pgx/sqlc), gRPC & Protobuf"]
+    Base --> T2["Track 2: Distributed Systems & Cloud Infrastructure<br/>Docker, Kubernetes Controllers/Operators, etcd, Prometheus & OpenTelemetry"]
+    Base --> T3["Track 3: DevOps & High-Speed CLI Tooling<br/>Cobra, Viper, Cross-Platform Single Binaries, Automation Daemons"]
+    T1 --> T4["Track 4: High-Throughput AI Gateways & Proxies<br/>SSE Token Streaming, LLM Load Balancing/Routing, MCP Go SDK, Vector DBs"]

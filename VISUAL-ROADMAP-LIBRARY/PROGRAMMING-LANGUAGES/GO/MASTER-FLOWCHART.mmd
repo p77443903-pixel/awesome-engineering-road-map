@@ -1,0 +1,17 @@
+flowchart TD
+    L0["LEVEL 0: Go Toolchain & Modules<br/>go CLI, go mod init, gofmt, go vet, Termux pkg install golang"]
+    L1["LEVEL 1: Core Syntax, Types & Control Flow<br/>var vs :=, Basic Types, Constants, if/switch, for Loops, Multiple Returns"]
+    L2["LEVEL 2: Composite Types, Pointers & Errors<br/>Arrays, Slices & Capacity, Maps, Structs, Pointers, Explicit error & defer"]
+    L3["LEVEL 3: Methods, Interfaces & Generics<br/>Value vs Pointer Receivers, Implicit Interfaces, Struct Embedding, Generics"]
+    L4["LEVEL 4: Concurrency & Context<br/>Goroutines, Unbuffered/Buffered Channels, select, sync.Mutex, context.Context"]
+    L5["LEVEL 5: Standard Library, Testing & Tooling<br/>net/http, encoding/json, testing Table-Driven Tests, -race Detector, golangci-lint"]
+    L6["LEVEL 6: Domain Specialization<br/>Cloud-Native APIs | Distributed Systems & K8s | DevOps & CLI | AI Gateways"]
+    L7["LEVEL 7: Runtime Internals, Profiling & Frontier<br/>pprof CPU/Heap Profiling, Escape Analysis, GC Tuning, Go Memory Model"]
+
+    L0 --> L1
+    L1 --> L2
+    L2 --> L3
+    L3 --> L4
+    L4 --> L5
+    L5 --> L6
+    L6 --> L7

@@ -1,0 +1,20 @@
+flowchart TD
+    Mod["go mod, gofmt & go vet"] --> Syntax["Types, := Declarations & Functions"]
+    Syntax --> Comp["Slices, Maps & Structs"]
+    Comp --> Ptr["Pointers (*T / &v) & Memory Layout"]
+    Syntax --> Err["Explicit error Returns, errors.Is/As & defer"]
+
+    Comp --> Methods["Methods (Value vs Pointer Receivers)"]
+    Ptr --> Methods
+    Methods --> Iface["Implicit Interfaces & Composition"]
+    Iface --> Gen["Type Parameters (Generics)"]
+
+    Methods --> Goroutine["Goroutines & sync.WaitGroup"]
+    Goroutine --> Chan["Channels & select Multiplexing"]
+    Chan --> Sync["sync.Mutex & Race Detector (-race)"]
+    Chan --> Ctx["context.Context (Timeouts & Cancellation)"]
+
+    Iface --> StdHTTP["net/http & encoding/json"]
+    Ctx --> StdHTTP
+    StdHTTP --> Test["Table-Driven Tests & Benchmarks"]
+    Test --> Cloud["gRPC, Microservices & Cloud Infra"]
