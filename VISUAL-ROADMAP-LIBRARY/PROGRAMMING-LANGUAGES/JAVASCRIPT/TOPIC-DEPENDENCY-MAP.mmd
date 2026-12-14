@@ -1,0 +1,18 @@
+flowchart TD
+    Runtime["Browser & Node.js Runtime"] --> Syntax["let/const, Types & Functions"]
+    Syntax --> ArrObj["Arrays, Objects & Destructuring"]
+    ArrObj --> HOF["Array Methods (map, filter, reduce)"]
+    ArrObj --> JSON["JSON & Error Handling (try/catch)"]
+
+    Syntax --> Scope["Lexical Scope & Closures"]
+    ArrObj --> Proto["Prototypes, this & ES6 Classes"]
+    Proto --> Modules["ES Modules (import / export)"]
+
+    Scope --> EventLoop["Event Loop & Callbacks"]
+    EventLoop --> Promises["Promises & async / await"]
+    Promises --> Fetch["Fetch API & HTTP Requests"]
+
+    ArrObj --> DOM["Browser DOM & Event Delegation"]
+    Modules --> Tooling["npm / pnpm, ESLint & Vitest"]
+    Fetch --> FullStack["React / Next.js & Node.js APIs"]
+    Tooling --> FullStack
