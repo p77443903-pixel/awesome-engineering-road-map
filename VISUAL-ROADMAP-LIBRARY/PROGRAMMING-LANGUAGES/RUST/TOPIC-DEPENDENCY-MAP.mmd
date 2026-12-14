@@ -1,0 +1,20 @@
+flowchart TD
+    Cargo["rustup, Cargo & Clippy"] --> Syntax["Variables (mut), Types & Functions"]
+    Syntax --> Own["Ownership & Move Semantics"]
+    Own --> Borrow["References (&T / &mut T) & Borrowing"]
+    Borrow --> Slice["String, &str & Slices"]
+
+    Own --> StructEnum["Structs, Enums & Pattern Matching"]
+    StructEnum --> Err["Option, Result & ? Operator"]
+    StructEnum --> Traits["Traits, Generics & Trait Bounds"]
+    Borrow --> Lifetime["Lifetime Annotations ('a)"]
+
+    Traits --> Coll["Collections (Vec, HashMap) & Iterators"]
+    Coll --> ModTest["Modules (mod/pub) & cargo test"]
+
+    Own --> SmartPtr["Smart Pointers (Box, Rc, Arc, Mutex)"]
+    SmartPtr --> Threads["Fearless Concurrency (Send & Sync)"]
+    Threads --> Async["Async Rust & Tokio Runtime"]
+
+    Traits --> PyO3["Python Extensions (PyO3 & maturin)"]
+    ModTest --> CLI["Systems & CLI Tools (clap / serde)"]

@@ -1,0 +1,17 @@
+flowchart TD
+    L0["LEVEL 0: Toolchain & Cargo Setup<br/>rustup, rustc, Cargo.toml, cargo check/run/clippy, rustfmt"]
+    L1["LEVEL 1: Core Syntax & Control Flow<br/>let vs let mut, Shadowing, Scalar/Compound Types, Expressions, Functions"]
+    L2["LEVEL 2: Ownership, Borrowing & Lifetimes<br/>Move Semantics, References (&T / &mut T), Borrow Checker, Slices, Lifetimes"]
+    L3["LEVEL 3: Structs, Enums & Error Handling<br/>Structs, impl, Enums, Pattern Matching (match/if let), Option & Result (?)"]
+    L4["LEVEL 4: Collections, Generics & Traits<br/>Vec, String, HashMap, Generics, Traits & Trait Bounds, Iterators & Closures"]
+    L5["LEVEL 5: Smart Pointers, Concurrency & Testing<br/>Box, Rc, Arc, RefCell, Mutex, Threads (Send/Sync), cargo test & Modules"]
+    L6["LEVEL 6: Domain Specialization<br/>Systems & CLI | AI Infra & PyO3 | Async Backend | Embedded & WebAssembly"]
+    L7["LEVEL 7: Async Runtimes, Macros & Unsafe<br/>Tokio Async Runtime, Declarative/Procedural Macros, Unsafe Rust & C FFI"]
+
+    L0 --> L1
+    L1 --> L2
+    L2 --> L3
+    L3 --> L4
+    L4 --> L5
+    L5 --> L6
+    L6 --> L7
