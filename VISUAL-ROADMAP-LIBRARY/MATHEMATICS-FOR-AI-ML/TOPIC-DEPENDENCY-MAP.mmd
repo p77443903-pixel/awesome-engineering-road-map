@@ -1,0 +1,23 @@
+flowchart TD
+    Num["Sets, Functions, Logs & Sigma Notation"] --> Vec["Vectors, Norms & Dot Product"]
+    Vec --> Mat["Matrix Multiplication, Inverse & Rank"]
+    Mat --> Eigen["Eigenvalues, Eigenvectors & SVD"]
+    Eigen --> PCA["Orthogonal Projections & PCA"]
+    Mat --> Tensor["Multi-Dimensional Tensors & Broadcasting"]
+
+    Num --> Calc["Derivatives & Chain Rule"]
+    Vec --> Grad["Partial Derivatives & Gradient Vector"]
+    Mat --> Jac["Jacobian & Hessian Matrices"]
+    Grad --> Backprop["Computation Graphs & Backpropagation"]
+    Jac --> Opt["Gradient Descent, Momentum & Adam"]
+
+    Num --> Prob["Probability, Conditional Rules & Bayes Theorem"]
+    Prob --> Dist["Distributions (Gaussian, Bernoulli, Categorical)"]
+    Vec --> Cov["Expectation, Variance & Covariance Matrix"]
+    Dist --> Cov
+    Dist --> MLE["Maximum Likelihood (MLE) & MAP"]
+
+    Dist --> Info["Shannon Entropy, Cross-Entropy & KL Divergence"]
+    Backprop --> DLMath["Neural Networks, Softmax & Attention Math"]
+    Info --> DLMath
+    Tensor --> DLMath
