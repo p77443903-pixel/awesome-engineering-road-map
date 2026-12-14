@@ -1,0 +1,22 @@
+flowchart TD
+    Comp["Compiler & Build Flags"] --> Types["Types, Variables & Control Flow"]
+    Types --> Func["Functions & References (&)"]
+    Func --> Ptr["Stack/Heap & Raw Pointers (*)"]
+    Ptr --> Str["Arrays, std::string & string_view"]
+
+    Func --> OOP["Classes, Constructors & Destructors"]
+    Ptr --> RAII["RAII & Resource Ownership"]
+    OOP --> RAII
+    OOP --> Poly["Inheritance & Virtual Polymorphism"]
+
+    RAII --> SmartPtr["Smart Pointers (unique_ptr / shared_ptr)"]
+    RAII --> Move["Move Semantics & Rvalue References"]
+    Func --> Tmpl["Templates (Function & Class)"]
+    Tmpl --> STL["STL Containers, Iterators & Algorithms"]
+
+    STL --> CMake["CMake & Multi-File Builds"]
+    RAII --> San["Sanitizers (ASan/UBSan) & Debugging"]
+    CMake --> Test["Unit Testing (Catch2 / GoogleTest)"]
+
+    SmartPtr --> Thread["Multithreading (std::thread / atomic)"]
+    STL --> PyBind["Python C++ Extensions (pybind11)"]

@@ -1,0 +1,17 @@
+flowchart TD
+    L0["LEVEL 0: Compiler & Build Setup<br/>clang++/g++, Preprocessing, Compiling, Linking, Flags"]
+    L1["LEVEL 1: Core Syntax & Control Flow<br/>Variables, Primitive Types, Operators, if/switch, Loops, Functions"]
+    L2["LEVEL 2: Memory, Pointers & Strings<br/>Stack vs Heap, Raw Pointers, References, Arrays, string_view"]
+    L3["LEVEL 3: OOP & RAII<br/>struct/class, Constructors, Destructors, Inheritance, Polymorphism, Rule of 3/5"]
+    L4["LEVEL 4: Modern C++ & STL<br/>Smart Pointers, Move Semantics, Templates, STL Containers, Algorithms"]
+    L5["LEVEL 5: Build Systems, Testing & Debugging<br/>CMake, Catch2/GoogleTest, lldb/gdb, Sanitizers, Git"]
+    L6["LEVEL 6: Domain Specialization<br/>AI/HPC | Systems | Embedded & Robotics | Game Dev | Competitive Prog"]
+    L7["LEVEL 7: Concurrency & Frontier<br/>std::thread, mutex, atomic, Lock-Free Basics, C++20 Coroutines, mdspan"]
+
+    L0 --> L1
+    L1 --> L2
+    L2 --> L3
+    L3 --> L4
+    L4 --> L5
+    L5 --> L6
+    L6 --> L7
