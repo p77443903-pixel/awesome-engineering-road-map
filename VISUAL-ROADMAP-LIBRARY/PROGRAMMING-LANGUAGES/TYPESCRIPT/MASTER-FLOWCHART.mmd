@@ -1,0 +1,17 @@
+flowchart TD
+    L0["LEVEL 0: Compiler & Toolchain Setup<br/>tsc Compiler, tsconfig.json (strict mode), tsx, Node.js / Bun"]
+    L1["LEVEL 1: Basic Types & Annotations<br/>Primitives, Arrays, Tuples, any vs unknown, void, never, Unions & Intersections"]
+    L2["LEVEL 2: Interfaces, Type Aliases & Narrowing<br/>interface vs type, Literal Types, typeof/in Guards, Discriminated Unions"]
+    L3["LEVEL 3: Functions, Classes & Declarations<br/>Function Overloads, readonly, Access Modifiers, Modules, .d.ts Files"]
+    L4["LEVEL 4: Generics & Utility Types<br/>Generic Functions/Types, extends Constraints, keyof, Partial, Pick, Omit, Record"]
+    L5["LEVEL 5: Type-Level Logic & Runtime Validation<br/>Conditional & Mapped Types, satisfies, Zod Validation, ESLint, Vitest"]
+    L6["LEVEL 6: Domain Specialization<br/>Full-Stack Next.js | Type-Safe Backend | AI Web & MCP | Libraries & Monorepos"]
+    L7["LEVEL 7: Scale, Compiler & Frontier<br/>Project References, Turborepo, AST Transforms, Native TS Compiler (Project Corsa)"]
+
+    L0 --> L1
+    L1 --> L2
+    L2 --> L3
+    L3 --> L4
+    L4 --> L5
+    L5 --> L6
+    L6 --> L7

@@ -1,0 +1,18 @@
+flowchart TD
+    JS["JavaScript Core"] --> Config["tsconfig.json (strict) & Basic Types"]
+    Config --> Union["Union, Intersection & Literal Types"]
+    Union --> Narrow["Type Narrowing & Discriminated Unions"]
+    Config --> ObjTypes["interface vs type & readonly"]
+
+    ObjTypes --> FuncClass["Typed Functions, Overloads & Classes"]
+    FuncClass --> Decl["ES Modules & .d.ts Declaration Files"]
+    FuncClass --> Generics["Generics & extends Constraints"]
+
+    Generics --> Keyof["keyof, typeof & Indexed Access"]
+    Keyof --> Utils["Utility Types (Pick, Omit, Partial, ReturnType)"]
+    Utils --> Mapped["Mapped & Conditional Types"]
+
+    Narrow --> Zod["Runtime Schema Validation (Zod)"]
+    Decl --> Tooling["ESLint / Biome & Vitest"]
+    Zod --> FullStack["End-to-End APIs (Hono / tRPC / Next.js)"]
+    Tooling --> FullStack
