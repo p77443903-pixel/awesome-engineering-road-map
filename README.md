@@ -1,24 +1,123 @@
-# 🚀 Awesome Engineering Roadmap (A-to-Z AI Engineering)
+# 🚀 Awesome Engineering Roadmap
+### Your Zero-Cost Path from Beginner to AI Engineer
 
-> **Idea → Code → Model → Eval → API → Deploy → Monitor → Scale**
+> Learn → Build → Evaluate → Deploy → Monitor → Improve
 
-A complete, open-source, ₹0-cost AI Engineering curriculum—from Computer Fundamentals, Linux, Python & C++ to Deep Learning, Transformers, Multimodal LLMs, RAG, AI Agents (MCP), MLOps/LLMOps, AI Security, and System Design.
+An open-source learning roadmap covering computer fundamentals, programming, mathematics, machine learning, deep learning, LLMs, RAG, AI agents and production AI engineering.
 
-## 🧭 Quick Start
-- 👉 **New here?** Read [`START_HERE.md`](./START_HERE.md)
-- 🗺️ **Full Curriculum Map:** [`ROADMAP.md`](./ROADMAP.md)
-- 📚 **Free Resource Vault:** [`RESOURCES/RESOURCES_VAULT.md`](./RESOURCES/RESOURCES_VAULT.md)
-- ✅ **Mastery Gate Tracker:** [`TRACKERS/PROGRESS_TRACKER.md`](./TRACKERS/PROGRESS_TRACKER.md)
-- 🧪 **Hands-on Projects:** [`PROJECT-LAB/`](./PROJECT-LAB/)
-- 🎯 **Interview & Career Prep:** [`INTERVIEW-PREPARATION/`](./INTERVIEW-PREPARATION/) | [`CAREER-CENTER/`](./CAREER-CENTER/)
+## 🧭 START HERE
 
-## 📂 Repository Architecture
-- `00-FOUNDATIONS/` — Computer Fundamentals, Linux, Terminal, Git/GitHub, Networking
-- `01-PROGRAMMING/` — Production Python, C++, OOP, Problem Solving
-- `02-CORE-COMPUTER-SCIENCE/` — DSA, OS, DBMS, Computer Networks, Software Engineering
-- `03-MATHEMATICS/` — Linear Algebra, Calculus, Probability, Statistics
-- `04-DATA-ENGINEERING/` — SQL, NumPy, Pandas, Data Pipelines
-- `05-MACHINE-LEARNING/` → `16-SYSTEM-DESIGN/` — Complete AI, LLM, RAG, Agents, Cloud, MLOps & Security Stack
-- `PROJECT-LAB/` — Beginner, Intermediate, Advanced & Flagship Projects
-- `INTERVIEW-PREPARATION/` & `CAREER-CENTER/` — Coding, ML/AI Interviews, Portfolio & Japan Track
-- `BOOK-LIBRARY/`, `ASSESSMENTS/`, `RESOURCES/`, `TRACKERS/`
+| What do you need? | Open |
+|---|---|
+| Begin learning | [Start Here](./START_HERE.md) |
+| Complete learning path | [Visual Roadmap](./ROADMAP.md) |
+| Free courses and books | [Resource Vault](./RESOURCES/RESOURCES_VAULT.md) |
+| Track your progress | [Progress Tracker](./TRACKERS/PROGRESS_TRACKER.md) |
+| Practical projects | [Project Lab](./PROJECT-LAB/) |
+| Interview preparation | [Interview Center](./INTERVIEW-PREPARATION/) |
+| Career preparation | [Career Center](./CAREER-CENTER/) |
+| Books and reading material | [Book Library](./BOOK-LIBRARY/) |
+
+---
+
+## 🗺️ THE COMPLETE LEARNING JOURNEY
+
+| Stage | Subject | Learning Module |
+|---|---|---|
+| 00 | Computer Fundamentals, Linux, Git | [Foundations](./00-FOUNDATIONS/) |
+| 01 | Python, C++, Programming | [Programming](./01-PROGRAMMING/) |
+| 02 | DSA, OS, DBMS, Networks | [Core CS](./02-CORE-COMPUTER-SCIENCE/) |
+| 03 | Linear Algebra, Calculus, Statistics | [Mathematics](./03-MATHEMATICS/) |
+| 04 | SQL, NumPy, Pandas | [Data Engineering](./04-DATA-ENGINEERING/) |
+| 05 | Classical Machine Learning | [ML](./05-MACHINE-LEARNING/) |
+| 06 | Neural Networks, Deep Learning | [Deep Learning](./06-DEEP-LEARNING/) |
+| 07 | Computer Vision | [CV](./07-COMPUTER-VISION/) |
+| 08 | Natural Language Processing | [NLP](./08-NLP/) |
+| 09 | Transformers and LLMs | [Transformers](./09-TRANSFORMERS-LLMS/) |
+| 10 | Generative AI | [Generative AI](./10-GENERATIVE-AI/) |
+| 11 | Retrieval-Augmented Generation | [RAG](./11-RAG-SYSTEMS/) |
+| 12 | AI Agents and MCP | [AI Agents](./12-AI-AGENTS-MCP/) |
+| 13 | Backend, APIs and Cloud | [Backend & Cloud](./13-BACKEND-API-CLOUD/) |
+| 14 | MLOps and LLMOps | [MLOps](./14-MLOPS-LLMOPS/) |
+| 15 | AI Security | [Security](./15-AI-SECURITY/) |
+| 16 | System Design | [System Design](./16-SYSTEM-DESIGN/) |
+
+## 📚 BOOKS, NOTES & RESOURCES
+
+- [Book Library](./BOOK-LIBRARY/) — organised reading material.
+- [Resource Vault](./RESOURCES/RESOURCES_VAULT.md) — free courses, official documentation and practice platforms.
+- [Assessments](./ASSESSMENTS/) — knowledge checks.
+- [Progress Tracker](./TRACKERS/PROGRESS_TRACKER.md) — track completed learning.
+
+## 🧪 PRACTICAL LEARNING
+
+- [Project Lab](./PROJECT-LAB/) — build projects and develop a portfolio.
+- [Programming](./01-PROGRAMMING/) — practise coding.
+- [Interview Preparation](./INTERVIEW-PREPARATION/) — prepare for technical interviews.
+- [Career Center](./CAREER-CENTER/) — career planning and job readiness.
+
+## 🌏 CAREER PATH
+
+Our long-term career pathway focuses on:
+
+- Programming and computer science foundations.
+- Machine learning and AI engineering skills.
+- Building and deploying real-world projects.
+- GitHub portfolio and resume preparation.
+- Internship and job interview preparation.
+- Japan-focused career preparation and Japanese language learning.
+
+## 🤝 COMMUNITY & CONTRIBUTIONS
+
+Have an idea, found an error or want to suggest a resource?
+
+- [Report an issue](https://github.com/p77443903-pixel/awesome-engineering-road-map/issues)
+- [Browse existing issues](https://github.com/p77443903-pixel/awesome-engineering-road-map/issues)
+- [Visit the repository](https://github.com/p77443903-pixel/awesome-engineering-road-map)
+
+## 📂 REPOSITORY STRUCTURE
+
+\`\`\`text
+00-FOUNDATIONS/
+01-PROGRAMMING/
+02-CORE-COMPUTER-SCIENCE/
+03-MATHEMATICS/
+04-DATA-ENGINEERING/
+05-MACHINE-LEARNING/
+06-DEEP-LEARNING/
+07-COMPUTER-VISION/
+08-NLP/
+09-TRANSFORMERS-LLMS/
+10-GENERATIVE-AI/
+11-RAG-SYSTEMS/
+12-AI-AGENTS-MCP/
+13-BACKEND-API-CLOUD/
+14-MLOPS-LLMOPS/
+15-AI-SECURITY/
+16-SYSTEM-DESIGN/
+PROJECT-LAB/
+INTERVIEW-PREPARATION/
+CAREER-CENTER/
+BOOK-LIBRARY/
+ASSESSMENTS/
+RESOURCES/
+TRACKERS/
+\`\`\`
+
+## 🎯 OUR LEARNING PHILOSOPHY
+
+1. Learn foundations before frameworks.
+2. Follow one primary resource at a time.
+3. Practise every concept with code.
+4. Build projects instead of only watching tutorials.
+5. Test and document your work.
+6. Verify resources and distinguish completed content from planned content.
+
+---
+
+**Open Source • Beginner Friendly • Free Learning Resources**
+
+If this roadmap helps you, consider starring the repository!
+
+[⭐ Star this repository](https://github.com/p77443903-pixel/awesome-engineering-road-map)
+
