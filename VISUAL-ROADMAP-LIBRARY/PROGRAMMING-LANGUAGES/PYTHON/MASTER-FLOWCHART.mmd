@@ -1,0 +1,24 @@
+flowchart TD
+    L0["LEVEL 0: Environment & Runtime<br/>Python 3.11+, Termux/PC Shell, REPL vs Scripts"]
+    L1A["LEVEL 1A: Syntax & Types<br/>Indentation, Variables, int, float, str, bool, None"]
+    L1B["LEVEL 1B: Control Flow & Functions<br/>if/match, for/while, def, args/kwargs, LEGB Scope"]
+    L2A["LEVEL 2A: Collections & Comprehensions<br/>list, tuple, set, dict, Counter, Comprehensions"]
+    L2B["LEVEL 2B: Modules, Files & Exceptions<br/>import, pathlib, JSON/CSV, try/except, Custom Errors"]
+    L3A["LEVEL 3A: OOP & Data Modeling<br/>Classes, Inheritance, Composition, Dunders, Dataclasses"]
+    L3B["LEVEL 3B: Pythonic Internals & Typing<br/>Generators, Decorators, Context Managers, Type Hints"]
+    L4["LEVEL 4: Internals & Concurrency<br/>Memory/GC, GIL, asyncio, Thread/Process Pools, Profiling, Security"]
+    L5["LEVEL 5: Production Engineering<br/>venv/uv, pyproject.toml, pytest, ruff, mypy, logging, Git, httpx, SQL"]
+    L6["LEVEL 6: Domain Specialization<br/>Backend | AI/ML | Automation | Data Science | AI Agents"]
+    L7["LEVEL 7: Native Extensions & Frontier<br/>C++/Rust Bindings (pybind11/PyO3), Cython, AST, PEP 703 Exploration"]
+
+    L0 --> L1A
+    L1A --> L1B
+    L1B --> L2A
+    L2A --> L2B
+    L2B --> L3A
+    L3A --> L3B
+    L3B --> L4
+    L3B --> L5
+    L4 --> L6
+    L5 --> L6
+    L6 --> L7

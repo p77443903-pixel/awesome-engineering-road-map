@@ -1,0 +1,23 @@
+flowchart TD
+    Syntax["Syntax & Primitive Types"] --> Control["Control Flow (if / loops)"]
+    Control --> Func["Functions & LEGB Scope"]
+    Func --> Coll["Collections (list, dict, set, tuple)"]
+    Coll --> Comp["Comprehensions"]
+    Func --> Mod["Modules & Packages"]
+    Coll --> FileIO["pathlib & File I/O (JSON/CSV)"]
+    FileIO --> Exc["Exception Handling"]
+
+    Func --> OOP["OOP & Dataclasses"]
+    Coll --> OOP
+    OOP --> Gen["Iterators & Generators"]
+    Func --> Dec["Decorators & Context Managers"]
+    OOP --> Types["Static Type Hints"]
+
+    Mod --> Pkg["venv / uv & pyproject.toml"]
+    Exc --> Test["pytest & Structured Logging"]
+    Types --> HTTP["HTTP APIs (httpx) & Validation"]
+    FileIO --> SQL["SQL & SQLAlchemy"]
+
+    Gen --> Async["asyncio & Concurrency"]
+    HTTP --> Async
+    OOP --> Mem["Memory Model, GIL & Profiling"]
