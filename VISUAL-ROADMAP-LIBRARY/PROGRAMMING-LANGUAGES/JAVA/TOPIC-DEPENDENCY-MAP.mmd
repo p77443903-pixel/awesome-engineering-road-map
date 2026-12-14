@@ -1,0 +1,19 @@
+flowchart TD
+    JDK["JDK Setup & Bytecode"] --> Syntax["Types, Control Flow & Methods"]
+    Syntax --> OOP["Classes, Interfaces & Polymorphism"]
+    OOP --> ModernTypes["Records & Sealed Classes"]
+    OOP --> Exc["Exceptions & try-with-resources"]
+
+    OOP --> Gen["Generics & Type Bounds"]
+    Gen --> Coll["Collections (ArrayList, HashMap, Set)"]
+    Coll --> Func["Lambdas & Functional Interfaces"]
+    Func --> Streams["Streams API & Optional"]
+
+    Coll --> Threads["Multithreading & ExecutorService"]
+    Threads --> VThreads["Virtual Threads & CompletableFuture"]
+    OOP --> JVM["JVM Memory Model & Garbage Collection"]
+
+    Streams --> Build["Maven / Gradle & JUnit 5"]
+    Exc --> SQL["JDBC & Relational Databases"]
+    Build --> Spring["Spring Boot & REST APIs"]
+    VThreads --> Spring
