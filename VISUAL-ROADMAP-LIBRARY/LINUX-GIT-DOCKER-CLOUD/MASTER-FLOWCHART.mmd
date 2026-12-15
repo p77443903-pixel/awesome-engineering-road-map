@@ -1,0 +1,17 @@
+flowchart TD
+    L0["LEVEL 0: Linux Filesystem & CLI Foundations<br/>Filesystem Hierarchy, Navigation, Permissions (chmod/chown), Pipes & Redirection, PATH"]
+    L1["LEVEL 1: Text Processing, Bash Scripting & Processes<br/>grep, sed, awk, jq, Bash Scripts (set -euo pipefail), ps/htop, systemd & cron"]
+    L2["LEVEL 2: Networking, SSH & Remote Servers<br/>TCP/IP, DNS, HTTP/TLS, Ports & Firewalls, curl/dig, SSH Keys, rsync & tmux"]
+    L3["LEVEL 3: Git Version Control & Collaboration<br/>Commits & DAG, Branching, Merge vs Rebase, stash/reset/reflog, PRs & Secret Hygiene"]
+    L4["LEVEL 4: Containers & Docker Engineering<br/>Images vs Containers, Multi-Stage Dockerfiles, Volumes, Networks & Docker Compose"]
+    L5["LEVEL 5: CI/CD Automation & Cloud Foundations<br/>GitHub Actions Pipelines, Cloud Compute VMs, Object Storage (S3), VPC & IAM Security"]
+    L6["LEVEL 6: Domain Specialization<br/>GPU & AI Infra | Kubernetes & Cloud-Native | Infrastructure as Code | Observability & SRE"]
+    L7["LEVEL 7: Kernel Internals, eBPF & Scale Frontier<br/>Namespaces & cgroups, eBPF Tracing, Zero-Downtime Canary Rollouts, Multi-Region HA"]
+
+    L0 --> L1
+    L1 --> L2
+    L2 --> L3
+    L3 --> L4
+    L4 --> L5
+    L5 --> L6
+    L6 --> L7

@@ -1,0 +1,20 @@
+flowchart TD
+    FS["Linux Filesystem, Permissions & PATH"] --> Pipes["Pipes, Redirection & Text Tools (grep/jq)"]
+    Pipes --> Bash["Bash Scripting & Exit Codes"]
+    Pipes --> Proc["Processes, Signals & systemd"]
+
+    FS --> Net["TCP/IP, DNS, HTTP/TLS & Ports"]
+    Net --> SSH["SSH Keys, Remote Servers & tmux"]
+
+    FS --> GitCore["Git Basics (add, commit, branch, diff)"]
+    GitCore --> GitAdv["Merge, Rebase, Stash, Reset & Reflog"]
+    GitAdv --> CICD["GitHub Actions CI/CD Workflows"]
+
+    Bash --> Docker["Dockerfiles, Layers & Multi-Stage Builds"]
+    Net --> Docker
+    Docker --> Compose["Docker Compose & Container Networking"]
+
+    SSH --> Cloud["Cloud Compute, Object Storage (S3) & IAM"]
+    Compose --> Cloud
+    CICD --> Cloud
+    Cloud --> Scale["GPU Cloud / Kubernetes & IaC"]
