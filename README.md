@@ -121,3 +121,14 @@ If this roadmap helps you, consider starring the repository!
 
 [⭐ Star this repository](https://github.com/p77443903-pixel/awesome-engineering-road-map)
 
+
+---
+
+## Visual Roadmap Library (13 Complete Domain & Language Maps)
+
+Explore the full dependency-based visual curriculum library with Mermaid diagrams, Levels 0–7 roadmaps, and 4K infographic prompts:
+
+* **[Open Visual Roadmap Library Master Index](./VISUAL-ROADMAP-LIBRARY/README.md)**
+  * **Core AI & Data:** [Mathematics for AI & ML](./VISUAL-ROADMAP-LIBRARY/MATHEMATICS-FOR-AI-ML/README.md) • [Machine Learning & Deep Learning](./VISUAL-ROADMAP-LIBRARY/MACHINE-LEARNING-DEEP-LEARNING/README.md) • [LLMs, RAG & AI Agents](./VISUAL-ROADMAP-LIBRARY/LLMS-RAG-AI-AGENTS/README.md) • [Data Engineering & Databases](./VISUAL-ROADMAP-LIBRARY/DATA-ENGINEERING-DATABASES/README.md)
+  * **Infrastructure & Systems:** [Linux, Git, Docker & Cloud](./VISUAL-ROADMAP-LIBRARY/LINUX-GIT-DOCKER-CLOUD/README.md) • [System Design & Backend](./VISUAL-ROADMAP-LIBRARY/SYSTEM-DESIGN-BACKEND/README.md)
+  * **Programming Languages:** [Python](./VISUAL-ROADMAP-LIBRARY/PROGRAMMING-LANGUAGES/PYTHON/README.md) • [C++](./VISUAL-ROADMAP-LIBRARY/PROGRAMMING-LANGUAGES/CPP/README.md) • [Java](./VISUAL-ROADMAP-LIBRARY/PROGRAMMING-LANGUAGES/JAVA/README.md) • [JavaScript](./VISUAL-ROADMAP-LIBRARY/PROGRAMMING-LANGUAGES/JAVASCRIPT/README.md) • [TypeScript](./VISUAL-ROADMAP-LIBRARY/PROGRAMMING-LANGUAGES/TYPESCRIPT/README.md) • [Rust](./VISUAL-ROADMAP-LIBRARY/PROGRAMMING-LANGUAGES/RUST/README.md) • [Go](./VISUAL-ROADMAP-LIBRARY/PROGRAMMING-LANGUAGES/GO/README.md)
