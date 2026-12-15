@@ -1,0 +1,17 @@
+flowchart TD
+    L0["LEVEL 0: Data Foundations & Leakage Prevention<br/>Pandas/Polars, Missing Data, Feature Scaling, Train/Val/Test Splits"]
+    L1["LEVEL 1: Classical Supervised Learning<br/>Linear & Logistic Regression, Regularization, Decision Trees, Random Forest, XGBoost"]
+    L2["LEVEL 2: Unsupervised Learning & Evaluation<br/>K-Means, DBSCAN, PCA/UMAP, Cross-Validation, Precision/Recall/F1, ROC-AUC"]
+    L3["LEVEL 3: Neural Network Foundations<br/>Perceptron, MLPs, Activations, Loss Functions, Backprop, SGD/AdamW, Normalization"]
+    L4["LEVEL 4: Deep Learning Framework (PyTorch)<br/>Tensors, Autograd, nn.Module, Dataset/DataLoader, Mixed Precision, Checkpoints"]
+    L5["LEVEL 5: Core Architectures — Vision & Sequences<br/>CNNs, ResNet, RNN/LSTM, Self-Attention, Transformer Blocks, Transfer Learning"]
+    L6["LEVEL 6: Domain Specialization<br/>Computer Vision | NLP & Sequences | Tabular & RecSys | MLOps & Serving | RL"]
+    L7["LEVEL 7: Distributed Scale & Kernel Frontier<br/>DDP/FSDP Multi-GPU, Quantization (INT8/FP8), ONNX/TensorRT, Triton Kernels"]
+
+    L0 --> L1
+    L1 --> L2
+    L2 --> L3
+    L3 --> L4
+    L4 --> L5
+    L5 --> L6
+    L6 --> L7

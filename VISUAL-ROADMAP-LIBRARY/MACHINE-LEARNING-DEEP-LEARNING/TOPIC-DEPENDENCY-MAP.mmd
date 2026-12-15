@@ -1,0 +1,18 @@
+flowchart TD
+    Data["Tabular Data Cleaning & EDA"] --> Split["Train/Val/Test Splits & Leakage Control"]
+    Split --> Lin["Linear & Logistic Regression + Regularization"]
+    Lin --> Metrics["Cross-Validation & Evaluation Metrics"]
+    Metrics --> Trees["Decision Trees & Random Forests"]
+    Trees --> Boost["Gradient Boosting (XGBoost / LightGBM)"]
+    Split --> Unsup["Clustering (K-Means/DBSCAN) & PCA"]
+
+    Lin --> MLP["Multi-Layer Perceptrons (MLPs) & Backprop"]
+    Metrics --> MLP
+    MLP --> PyTorch["PyTorch (Tensors, Autograd, nn.Module, DataLoader)"]
+    PyTorch --> RegDL["Dropout, Weight Decay, BatchNorm & LayerNorm"]
+
+    RegDL --> CNN["Convolutional Nets (CNNs & ResNet)"]
+    RegDL --> Attn["Sequence Models & Self-Attention"]
+    CNN --> Transfer["Pretrained Backbones & Transfer Learning"]
+    Attn --> Transfer
+    Transfer --> Deploy["Model Export (ONNX), Quantization & Serving"]
