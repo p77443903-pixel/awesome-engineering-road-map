@@ -1,0 +1,17 @@
+flowchart TD
+    L0["LEVEL 0: LLM & Inference Foundations<br/>Tokenization (BPE/tiktoken), Context Windows, Sampling, Cloud APIs & Local Ollama"]
+    L1["LEVEL 1: Prompt Engineering & Structured Outputs<br/>System Prompts, Few-Shot, Chain-of-Thought, JSON Schema & Pydantic Validation"]
+    L2["LEVEL 2: Embeddings, Chunking & Vector Databases<br/>Dense Embeddings, Cosine Similarity, Document Parsing, Qdrant / pgvector / Chroma"]
+    L3["LEVEL 3: Retrieval-Augmented Generation (RAG)<br/>Naive RAG, Hybrid Search (BM25 + Vector), Metadata Filtering, Reranking, Query Rewrite"]
+    L4["LEVEL 4: Tool Calling & Model Context Protocol (MCP)<br/>Function Calling Loops, Schema Design, Sandboxing, MCP Servers & Clients"]
+    L5["LEVEL 5: AI Agents & Stateful Orchestration<br/>ReAct & Plan-Execute, Short/Long-Term Memory, Human-in-the-Loop, LangGraph / PydanticAI"]
+    L6["LEVEL 6: Domain Specialization<br/>Production RAG | Autonomous Agents | Post-Training & LoRA | High-Speed Inference | AI Security"]
+    L7["LEVEL 7: Evals, Observability & Reasoning Frontier<br/>Ragas/DeepEval, LLM-as-a-Judge, OpenTelemetry/Langfuse, Guardrails, Test-Time Compute"]
+
+    L0 --> L1
+    L1 --> L2
+    L2 --> L3
+    L3 --> L4
+    L4 --> L5
+    L5 --> L6
+    L6 --> L7

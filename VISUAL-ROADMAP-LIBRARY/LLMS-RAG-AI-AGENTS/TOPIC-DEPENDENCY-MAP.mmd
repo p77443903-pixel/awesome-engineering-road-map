@@ -1,0 +1,19 @@
+flowchart TD
+    LLM["LLM APIs, Tokenization & Context"] --> Prompt["System Prompts, CoT & Few-Shot"]
+    Prompt --> Struct["Structured Outputs (JSON Schema / Pydantic)"]
+
+    LLM --> Embed["Text & Multimodal Embeddings"]
+    Embed --> Chunk["Document Parsing & Chunking Strategies"]
+    Chunk --> VecDB["Vector Databases (Qdrant / pgvector)"]
+    VecDB --> NaiveRAG["Naive RAG Pipeline"]
+    NaiveRAG --> AdvRAG["Hybrid Search (BM25 + Vector) & Reranking"]
+
+    Struct --> Tools["Function / Tool Calling Execution Loops"]
+    Tools --> MCP["Model Context Protocol (MCP) Servers & Clients"]
+    MCP --> Agent["Stateful Agents (ReAct, Planning & Memory)"]
+    AdvRAG --> Agent
+
+    Agent --> Guard["Guardrails, Sandboxing & Human-in-the-Loop"]
+    AdvRAG --> Evals["Automated Evals (Ragas / LLM-as-a-Judge)"]
+    Agent --> Evals
+    Evals --> Trace["Tracing & Observability (Langfuse / OpenTelemetry)"]
