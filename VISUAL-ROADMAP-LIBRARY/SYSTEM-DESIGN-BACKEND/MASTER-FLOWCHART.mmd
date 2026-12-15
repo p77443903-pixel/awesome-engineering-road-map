@@ -1,0 +1,17 @@
+flowchart TD
+    L0["LEVEL 0: Network Protocols & API Foundations<br/>HTTP/1.1-HTTP/3, REST, GraphQL, gRPC, WebSockets, SSE, JSON & Protobuf"]
+    L1["LEVEL 1: Backend Application Architecture<br/>Stateless Services, Auth (JWT/OAuth2/RBAC), Rate Limiting, Idempotency, Pagination"]
+    L2["LEVEL 2: Storage Scaling & Caching Strategies<br/>Read Replicas, Sharding & Partitioning, Redis Caching, Eviction Policies & CDNs"]
+    L3["LEVEL 3: Asynchronous Messaging & Event-Driven Design<br/>Message Queues (RabbitMQ/SQS), Event Streaming (Kafka), Workers, Dead-Letter Queues"]
+    L4["LEVEL 4: Distributed Systems Core Theory<br/>CAP & PACELC Theorems, Consistency Models, Distributed Locks, Consensus (Raft), Clocks"]
+    L5["LEVEL 5: Reliability, Resilience & Observability<br/>Load Balancers, Circuit Breakers, Retries & Backoff, Health Checks, OpenTelemetry & SLOs"]
+    L6["LEVEL 6: Domain Specialization<br/>AI & LLM Serving Architecture | High-Throughput SaaS | Event-Driven Microservices | Real-Time Systems"]
+    L7["LEVEL 7: Multi-Region Scale & Chaos Frontier<br/>Active-Active Multi-Region, Cell-Based Architecture, Chaos Engineering, Zero-Downtime Migrations"]
+
+    L0 --> L1
+    L1 --> L2
+    L2 --> L3
+    L3 --> L4
+    L4 --> L5
+    L5 --> L6
+    L6 --> L7

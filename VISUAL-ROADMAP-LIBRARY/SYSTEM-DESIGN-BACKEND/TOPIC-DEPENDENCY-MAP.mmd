@@ -1,0 +1,13 @@
+flowchart TD
+    Proto["HTTP/TLS, REST, gRPC & Streaming (SSE/WS)"] --> API["Stateless APIs, Auth & Rate Limiting"]
+    API --> Cache["Caching (Redis), CDNs & Eviction Policies"]
+    API --> DBScale["DB Replication, Partitioning & Sharding"]
+    DBScale --> DistTheory["CAP/PACELC, Consistency & Distributed Locks"]
+    Cache --> DistTheory
+
+    API --> Async["Message Queues, Kafka & Background Workers"]
+    Async --> Idemp["Idempotency Keys, Sagas & Outbox Pattern"]
+    DistTheory --> Resil["Load Balancers, Circuit Breakers & Retries"]
+    Idemp --> Resil
+    Resil --> Obs["OpenTelemetry Tracing, Metrics & SLOs"]
+    Obs --> AISys["Large-Scale AI Gateways & Distributed Systems"]
