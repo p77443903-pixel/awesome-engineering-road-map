@@ -1,0 +1,17 @@
+flowchart TD
+    L0["LEVEL 0: Data Formats & Storage Foundations<br/>CSV, JSON, Parquet, Arrow, OLTP vs OLAP, SQLite & PostgreSQL Setup"]
+    L1["LEVEL 1: Core SQL & Analytical Queries<br/>SELECT, JOINs, GROUP BY, Subqueries, CTEs, Window Functions"]
+    L2["LEVEL 2: Relational Modeling & Database Internals<br/>Normalization (1NF-3NF), B-Tree/GIN Indexes, EXPLAIN ANALYZE, ACID & Isolation"]
+    L3["LEVEL 3: NoSQL, Caching & Vector Storage<br/>Document (MongoDB), Key-Value (Redis), Hybrid Search & Vector DBs (pgvector/Qdrant)"]
+    L4["LEVEL 4: Batch Pipelines & Columnar Processing<br/>ETL vs ELT, Idempotency, Data Quality, Polars & DuckDB Local OLAP"]
+    L5["LEVEL 5: Workflow Orchestration & Warehousing<br/>Airflow / Dagster / Prefect, dbt Transformations, Dimensional Modeling (Star Schema)"]
+    L6["LEVEL 6: Domain Specialization<br/>AI Data & Vector Pipelines | Analytics Engineering | Real-Time Streaming | Lakehouse"]
+    L7["LEVEL 7: Distributed Storage & Streaming Frontier<br/>Apache Spark, Kafka/Flink CDC, Apache Iceberg / Delta Lake, Storage Internals"]
+
+    L0 --> L1
+    L1 --> L2
+    L2 --> L3
+    L3 --> L4
+    L4 --> L5
+    L5 --> L6
+    L6 --> L7

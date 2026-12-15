@@ -1,0 +1,16 @@
+flowchart TD
+    Formats["Data Formats (JSON, Parquet) & OLTP vs OLAP"] --> SQL["Core SQL (SELECT, JOINs, Aggregations)"]
+    SQL --> AdvSQL["CTEs & Window Functions"]
+    SQL --> Model["Schema Design, Keys & Normalization"]
+    Model --> Index["B-Tree / Hash / GIN Indexes & EXPLAIN"]
+    Model --> ACID["Transactions, ACID & Isolation Levels"]
+
+    Index --> PG["Production PostgreSQL & pgvector"]
+    Model --> NoSQL["NoSQL (Document & Redis Key-Value)"]
+    PG --> Vector["Hybrid Vector + Relational Storage"]
+
+    AdvSQL --> ColEngine["Columnar Engines (DuckDB & Polars)"]
+    Formats --> ColEngine
+    ColEngine --> ETL["Idempotent ETL/ELT & Data Validation"]
+    ETL --> Orch["Orchestration (Airflow / Dagster) & dbt"]
+    Orch --> Warehouse["Data Warehouses & Open Lakehouses (Iceberg)"]
