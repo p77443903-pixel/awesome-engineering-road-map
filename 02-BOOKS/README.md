@@ -8,3 +8,4 @@
 | **Git & GitHub** | *Takumi Git GitHub Guide* | [View](./Takumi_Git_GitHub_Guide.pdf) | [Download PDF](./Takumi_Git_GitHub_Guide.pdf?raw=true) |
 | **Mathematics for AI** | *Takumi Mathematics for Modern AI* | [View](./Takumi_Mathematics_for_Modern_AI.pdf) | [Download PDF](./Takumi_Mathematics_for_Modern_AI.pdf?raw=true) |
 | **SQL** | *Takumi SQL Master Complete Book* | [View](https://github.com/p77443903-pixel/awesome-engineering-road-map/blob/main/02-BOOKS/TAKUMI_JP_SQL_Master_Complete_Book.pdf) | [Download PDF](https://github.com/p77443903-pixel/awesome-engineering-road-map/blob/main/02-BOOKS/TAKUMI_JP_SQL_Master_Complete_Book.pdf?raw=true) |
+| **DSA** | *Takumi DSA Complete Guide* | [View](https://github.com/p77443903-pixel/awesome-engineering-road-map/blob/main/02-BOOKS/Takumi_DSA_Complete_Guide.pdf) | [Download PDF](https://github.com/p77443903-pixel/awesome-engineering-road-map/blob/main/02-BOOKS/Takumi_DSA_Complete_Guide.pdf?raw=true) |
